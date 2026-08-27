@@ -1,6 +1,3 @@
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/nrel/hsds-examples)
-
-
 # NLR Highly Scalable Data Service (HSDS) Examples
 
 NLR has many several of DOE's high-value datasets publicly available on AWS's Simple Storage Service (S3).  While users are free to
@@ -19,45 +16,18 @@ This repository provides examples and convenience functions for accessing the be
 
 There are several options for using HSDS to access NLR datasets.  The most common approaches are:
 
-1. Use GitHub Codespaces
-2. Access the NLR developer API
-3. Setup a local HSDS Server
-4. Setup a local HSDS Server on EC2 (AWS)
+1. Access the NLR developer API
+2. Setup a local HSDS Server
+3. Setup a local HSDS Server on EC2 (AWS)
 
-Options 1 or 2 are the two easiest ways to get started.  Option 4 requires an AWS account and will incur AWS charges for every hour the
+Option 1 is the easiest way to get started.  Option 3 requires an AWS account and will incur AWS charges for every hour the
 EC2 instance is running, but this option may be best suited for users planning long-running, heavy access to NLR datasets.
 
 Setup instructions for each appoach follow.
 
-### Use GitHub Codespaces
-
-GitHub Codespaces are a convienent way to run your development environment in the cloud.  This repository includes the necessary
-configuration files to run as a CodeSpace, no additional software is required.  When the codespace is launched, HSDS will be running
-in the background as part of the codespace.  And since the codespace runs in the cloud, access to the NLR data on S3 is quite fast. 
-To learn more about CodeSpaces, see: https://docs.github.com/en/codespaces/overview.  
-
-Github provides 120 free core hours (equivalent to running this repository continuously for 30 hours) per  account per month.
-For details on pricing, see: https://docs.github.com/en/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces.
-
-Running this repository as codespace:
-
-1. Open: https://github.com/codespaces  (or just click on the codespace banner at the top of this page)
-2. If you are not signed in to GitHub, sign in
-3. Click the "New codespace" button
-4. On the next page select the "NREL/hsds-examples" repository
-5. Select "US West" as the region
-6. Click the "Create Codespace" button
-
-It will take a few minutes until your codespace is ready to use.  Once ready, you can run any of the notebooks in this repository.
-
-When running the first cell in a notebook, you will be prompted to select a "kernel".  To do so, choose "Python Environments" and
-then "Python 3.10.13".
-
-Once your work is complete, you can delete the codespace, by going to http://github.com/codespaces, selecting our codespace, and clicking the "delete" button.
-
 ### Access the NLR developer API
 
-The second mehtod is to access the NLR developer API.  This is a web API that can be used to connect to an HSDS instances hosted by NLR.
+The NLR developer API is a web API that can be used to connect to an HSDS instances hosted by NLR.
 Since it is a shared resource, performance may be impacted by the number of other users accessing the API at any given time.
 
 
